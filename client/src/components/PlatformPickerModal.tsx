@@ -1,4 +1,4 @@
-import { Check, CheckCircleIcon, ExternalLinkIcon, XIcon } from "lucide-react";
+import { CheckCircleIcon, ExternalLinkIcon, XIcon } from "lucide-react";
 import { PLATFORMS } from "../assets/assets";
 
 interface PlatformPickerModalProps{
