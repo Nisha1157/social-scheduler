@@ -7,7 +7,7 @@ const Sidebar = ({isOpen, setIsOpen} : {isOpen: boolean, setIsOpen: (val:boolean
         logout:()=>{
             window.location.href="/";
         },
-        user:{name:"Nisha Das",email:"nisha@example.com"}
+        user:{name:"Ruchita",email:"Ruchita@example.com"}
     }
   const location=useLocation()
   const navItems=[
